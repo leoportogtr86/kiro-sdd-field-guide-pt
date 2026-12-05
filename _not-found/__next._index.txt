@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+:HL["/kiro-sdd-field-guide-pt/_next/static/css/a8c5e9171cb92f3b.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kiro-sdd-field-guide-pt/_next/static/css/a8c5e9171cb92f3b.css","precedence":"next"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"className":"__variable_4fa4b9 __variable_663748","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"za-306uReiRm_eMNwrV8p"}
