@@ -1,5 +1,7 @@
 # Kiro SDD Field Guide
 
+**Site no GitHub Pages:** [Abrir Kiro SDD Field Guide](https://leoportogtr86.github.io/kiro-sdd-field-guide-pt/)
+
 Guia completo em português para dominar Kiro IDE, Spec-Driven Development e a estrutura .kiro.
 
 ## Como rodar localmente
