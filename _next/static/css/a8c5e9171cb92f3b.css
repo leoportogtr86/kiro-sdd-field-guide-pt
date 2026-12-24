@@ -40,7 +40,6 @@ footer p, footer > a { color: #a6a3b1; }
   .sidebar nav { overflow-y: auto; }
   .full-explorer button { min-height: 44px; }
 }
-}
 /* Keep long snippets and IDE tabs inside their own scrollable surfaces. */
 .steering-code { min-width: 0; overflow: hidden; }
 .steering-code pre, .tabline { max-width: 100%; overflow-x: auto; }
